@@ -2,7 +2,7 @@ vars = {
   'chromium_git': 'https://chromium.googlesource.com',
 
   # GN CIPD package version.
-  'gn_version': 'git_revision:197d7a5fa261d011bb9db414031caeeb907ccfd1',
+  'gn_version': 'git_revision:938087829fcbcc8fd87835ee301dd522c7637685',
 
   # ninja CIPD package version.
   # https://chrome-infra-packages.appspot.com/p/infra/3pp/tools/ninja
@@ -17,7 +17,7 @@ allowed_hosts = [
 deps = {
   'buildtools':
       Var('chromium_git') + '/chromium/src/buildtools.git@' +
-          '0d39be5a3f129cf1f35e7812108a2184e2193315',
+          '2f41b66d4857c8efbfcb2a350f159944f71dbf7e',
 
   'buildtools/mac': {
     'packages': [
@@ -54,11 +54,11 @@ deps = {
 
   'third_party/googletest/src':
       Var('chromium_git') + '/external/github.com/google/googletest.git@' +
-          '4fe3307fb2d9f86d19777c7eb0e4809e9694dde7',
+          '0b656495436f57212be8700794a3d5fb14000c5f',
 
   'third_party/mini_chromium/src':
       Var('chromium_git') + '/chromium/mini_chromium@' +
-          'e5169551c51f3a52eee36b3b03f219cefe380237',
+          'c029983310e7b806aa4c75463d3a013c9558abde',
 
   'third_party/ninja': {
     'packages': [
